@@ -1,0 +1,13 @@
+{
+  "name": "Mode 3D Sanal Tur",
+  "short_name": "Mode 3D",
+  "description": "360° sanal tur editörü — web, VR ve SCORM 1.2 yayını",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f1115",
+  "theme_color": "#14161b",
+  "lang": "tr",
+  "icons": [{ "src": "ikon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }],
+  "file_handlers": [{ "action": "./", "accept": { "application/octet-stream": [".mode3d"] } }]
+}
